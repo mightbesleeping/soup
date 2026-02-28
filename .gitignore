@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PyCharm specific files
+.idea/
+
+# Executables (if you compile it later)
+dist/
+build/
+*.spec
